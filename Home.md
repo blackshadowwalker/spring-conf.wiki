@@ -1,4 +1,4 @@
-### # Welcome to the spring-conf wiki!
+#### Welcome to the spring-conf wiki!
 
 ## 1. configurate spring-conf
 
